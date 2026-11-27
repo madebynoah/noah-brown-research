@@ -7,12 +7,9 @@ The analysis reconstructs investment decisions using information available at th
 
 ## Research & Analysis
 
-**[Investment Research Memo](./PE_Investment_Research_Memo.pdf)**  
-Investment theses, historical transaction analysis, key findings, and investment recommendations.
+[Read Investment Research Memo](./PE_Investment_Research_Memo.pdf)
 
-**[Supporting Financial Analysis](./PE_Underwriting_Analysis.xlsx)**  
-Financial data, underwriting assumptions, calculations, and supporting investment analysis.
-
+[View Supporting Financial Analysis](./PE_Underwriting_Analysis.xlsx)
 ---
 
 **Noah Brown**  
